@@ -1,0 +1,99 @@
+/* Global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main layout for larger screens */
+.c1 {
+    background-image: url('bjimg.jpg');
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-template-rows: 8vh 8vh 80vh;
+    grid-template-columns: 30vw 30vw 30vw;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.left img {
+    height: 80vh;
+}
+
+/* Responsive design for tablet screens */
+@media (max-width: 768px) {
+    .c1 {
+        grid-template-rows: auto;
+        grid-template-columns: 1fr;
+        text-align: center;
+        background-image: none; /* Remove background image */
+    }
+
+    .left img {
+        display: none; /* Hide Dani image */
+    }
+
+    .name {
+        font-size: large;
+    }
+
+    .right p {
+        font-size: large;
+        max-width: 80%;
+        margin: auto;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 2vw;
+    }
+
+    .skill-list {
+        font-size: 14px;
+    }
+
+    .c2,
+    .c3,
+    .c4 {
+        height: auto;
+    }
+}
+
+/* Responsive design for phone screens */
+@media (max-width: 480px) {
+    .c1 {
+        grid-template-rows: auto;
+        grid-template-columns: 1fr;
+        text-align: center;
+        background-image: none; /* Remove background image */
+    }
+
+    .left img {
+        display: none; /* Hide Dani image */
+    }
+
+    .right p {
+        font-size: medium;
+        max-width: 90%;
+        margin: auto;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 3vw;
+    }
+
+    .skill-list {
+        font-size: 12px;
+    }
+
+    .c2,
+    .c3,
+    .c4 {
+        height: auto;
+    }
+}

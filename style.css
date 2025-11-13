@@ -1,0 +1,343 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.c1 {
+    background-image: url('bjimg.jpg');
+    width: 100%;
+    height: 100vh;
+    background-color: aqua;
+    display: grid;
+    grid-template-rows: 8vh 8vh 80vh;
+    grid-template-columns: 30vw 30vw 30vw;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.name {
+    grid-row: 1/1;
+    grid-column: 1/1;
+    color: coral;
+    margin: auto;
+    font-size: x-large;
+    font-weight: bold;
+    text-decoration: dashed;
+    font-family: "Exo 2", sans-serif;
+}
+
+nav {
+    grid-column: 2/2;
+    grid-row: 1/1;
+    color: white;
+
+    font-size: larger;
+
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 5vw;
+
+}
+
+nav ul li {
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+nav ul li:hover {
+    color: coral;
+    
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.left {
+    grid-column: 1/1;
+    grid-row: 3/3;
+
+    justify-self: center;
+    align-self: center;
+
+
+}
+
+.right {
+    grid-column: 2/2;
+    grid-row: 3/3;
+
+}
+
+.right p {
+    max-width: 40vw;
+    color: rgb(243, 166, 138);
+    font-size: x-large;
+    font-family: "Bubblegum Sans", sans-serif;
+    text-align: justify;
+
+
+    padding: 5px 5px 5px 5px;
+
+
+}
+
+.right ul {
+    display: flex;
+    list-style: none;
+    gap: 3vw;
+    margin-top: 5vh;
+}
+
+.right ul li img {
+    /* background-color: white;
+    border: 1px solid wheat;
+    border-radius: 4px; */
+    /* transition: all; */
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    
+}
+
+.right ul li img:hover {
+
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.left img {
+    height: 80vh;
+}
+
+.c2 {
+
+    width: 100%;
+    height: 80vh;
+    background-color: rgb(3, 3, 3);
+
+    display: grid;
+    grid-template-columns: 45vw 45vw;
+    grid-template-rows: 20vh 50vh;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.c2 .heading {
+    color: white;
+    font-size: xx-large;
+    font-weight: bold;
+    font-family: "Exo 2", sans-serif;
+
+
+    margin-left: 44vw;
+
+
+}
+
+.left1 ul {
+    display: flex;
+
+    gap: 1vh;
+    flex-direction: column;
+    color: white;
+    font-size: x-large;
+    font-weight: bold;
+
+}
+.right1 ul {
+    display: flex;
+
+    gap: 1vh;
+    flex-direction: column;
+    color: white;
+    font-size: x-large;
+    font-weight: bold;
+
+}
+
+.right1 {
+    grid-row: 2/2;
+    grid-column: 2/2;
+    color: white;
+}
+
+.left1 {
+    grid-column: 1/1;
+    grid-row: 2/2;
+    margin: 5vw;
+}
+
+.skill-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skill-list li {
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 16px;
+    position: relative;
+}
+
+/* Skill bar container */
+.skill-bar {
+    width: 100%;
+    background-color: rgb(251, 212, 197);
+    border-radius: 25px;
+    overflow: hidden;
+    height: 15px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+/* Skill level inside the bar */
+.skill-level {
+    height: 100%;
+    background-color: coral;
+    /* Light green color */
+    border-radius: 25px;
+    transition: width 0.5s ease-in-out;
+}
+
+.c3 {
+    width: 100%;
+    height: 80vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.sep {
+    width: 100%;
+    height: 2px;
+    background-color: rgb(53, 53, 53);
+
+}
+
+.about:hover {
+    background-color: #C5FFF8;
+    color: black;
+    
+}
+
+
+.aboutimg {
+    width: 8vw;
+    border: 3px solid rgb(247, 246, 244);
+    border-radius: 60px;
+    background-color: black;
+}
+
+.about {
+    width: 80vw;
+    height: 50vh;
+    /* background-color: rgb(172, 171, 171); */
+    border: 2px solid grey;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.about p {
+    margin-left: 10px;
+    margin-right: 10px;
+    text-align: center;
+}
+
+.foot {
+    width: 100%;
+    height: 60vh;
+    background-color: rgb(4, 4, 4);
+    display: flex;
+    flex-direction: column;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    gap: 2vh;
+
+}
+
+.f1 ul {
+    display: flex;
+    list-style: none;
+    gap: 2vw;
+}
+
+.f3 ul {
+    display: flex;
+    list-style: none;
+    gap: 2vw;
+}
+
+.f2 {}
+
+.c4 {
+    background-color: black;
+    width: 100%;
+    height: 120vh;
+    display: flex;
+    gap: 4vw;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4vh;
+    
+}
+.bottom{
+    gap: 4vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#b{
+    width: 20vw;
+    height: 50vh;
+    border: 2px solid gray;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-direction: column;
+    gap: 3vh;
+}
+.c4 img{
+    height: 20vh;
+}
+.c4 p{
+    max-width: 17vw;
+    text-align: center;
+}
+#b:hover{
+    background-color: #C5FFF8;
+    color: black;
+}
+@media screen and(max-width: 600px) {
+    nav {
+        grid-column: 1/2;
+        grid-row: 2/2;
+        color: white;
+    
+        font-size: larger;
+    
+    }
+    
+    
+}
